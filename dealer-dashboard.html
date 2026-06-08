@@ -27,6 +27,7 @@
 
 .sidebar ul{
     list-style:none;
+    padding: 0;
 }
 
 .sidebar ul li{
@@ -84,8 +85,11 @@
 }
 
 .bar{
-    flex:1;
+    width: 100%;
     background:#35538c;
+}
+.bar-item{
+    flex:1;
 }
 
 .bar1{height:150px;}
@@ -140,7 +144,7 @@
     color:#233f7a;
     border:none;
     width:60px;
-    height:55px;
+    height:60px;
     border-radius:10px;
     font-size:28px;
     cursor:pointer;
@@ -173,8 +177,18 @@
         font-size:28px;
         cursor:pointer;
         margin-bottom:20px;
+        text-align: left;   
     }
 }
+
+.bar-item small{
+    margin-bottom:8px;
+    font-size:13px;
+    font-weight:600;
+    color:#35538c;
+    text-align: center;
+}
+
 </style>
 
 </head>
@@ -328,18 +342,44 @@
 
 <div class="chart-box">
 
-<h2>Monthly Sales</h2>
+    <h2>Monthly Sales</h2>
 
-<div class="chart">
-<div class="bar bar1"></div>
-<div class="bar bar2"></div>
-<div class="bar bar3"></div>
-<div class="bar bar4"></div>
-<div class="bar bar5"></div>
+    <div class="chart">
+
+        <div class="bar-item">
+            <small>₹15K</small>
+            <div class="bar bar1"></div>
+            <span>Jan</span>
+        </div>
+
+        <div class="bar-item">
+            <small>₹22K</small>
+            <div class="bar bar2"></div>
+            <span>Feb</span>
+        </div>
+
+        <div class="bar-item">
+            <small>₹18K</small>
+            <div class="bar bar3"></div>
+            <span>Mar</span>
+        </div>
+
+        <div class="bar-item">
+            <small>₹30K</small>
+            <div class="bar bar4"></div>
+            <span>Apr</span>
+        </div>
+
+        <div class="bar-item">
+            <small>₹26K</small>
+            <div class="bar bar5"></div>
+            <span>May</span>
+        </div>
+
+    </div>
+
 </div>
-
 </div>
-
 </div>
 
 </div>

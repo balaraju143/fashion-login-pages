@@ -105,8 +105,8 @@ body{
         transition:0.3s ease;
         z-index:999;
         margin:0;
-        justify-content: center;
-        align-items: center;
+    
+    
     }
 
     .nav-links.active{
@@ -409,7 +409,6 @@ button:hover{
 
 }
 
-
 .password-box{
     position:relative;
     margin-bottom:15px;
@@ -418,21 +417,18 @@ button:hover{
 .password-box input{
     width:100%;
     padding:14px;
-    padding-right:45px;
-    border:1px solid #ddd;
-    border-radius:10px;
+    padding-right:50px;
 }
 
 .toggle-icon{
     position:absolute;
     right:15px;
-    top:50%;
+    top:40%;    
     transform:translateY(-50%);
     cursor:pointer;
     color:#666;
+    font-size:18px;
 }
-
-
 
 /* Signup Layout */
 .signup-container{
@@ -508,4 +504,19 @@ button:hover{
     .left-panel{
         display:none;
     }
+}
+
+.error-msg{
+    color:red;
+    font-size:14px;
+    margin-top:-10px;
+    margin-bottom:10px;
+    text-align:left;
+}
+
+.error-msg{
+    color:red;
+    font-size:13px;
+    margin-top:-10px;
+    margin-bottom:10px;
 }

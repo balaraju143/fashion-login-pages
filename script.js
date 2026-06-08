@@ -65,6 +65,28 @@ function registerUser() {
         return;
     }
 
+
+
+const emailError = document.getElementById("emailError");
+
+emailError.innerHTML = "";
+
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+if(!emailPattern.test(email)){
+    emailError.innerHTML = "Please enter a valid email address";
+
+    setTimeout(() => {
+        emailError.innerHTML = "";
+    }, 3000);
+
+    return;
+}
+
+
+
+
+
     button.innerHTML = "Creating Account...";
     button.disabled = true;
 
@@ -101,20 +123,38 @@ function loginUser() {
 
         return;
     }
-    
+const passwordError = document.getElementById("passwordError");
+
+passwordError.innerHTML = "";
+
 if(password.length < 8){
 
-    button.innerHTML = "Password Min 8 Characters";
-    button.style.background = "#dc3545";
+    passwordError.innerHTML =
+        "Password must contain at least 8 characters";
 
     setTimeout(() => {
-        button.innerHTML = "Login To Dashboard";
-        button.style.background = "#233f7a";
-    }, 2000);
+        passwordError.innerHTML = "";
+    }, 3000);
 
     return;
 }
 
+const emailError = document.getElementById("emailError");
+
+emailError.innerHTML = "";
+
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+if(!emailPattern.test(email)){
+
+    emailError.innerHTML = "Please enter a valid email address";
+
+    setTimeout(() => {
+        emailError.innerHTML = "";
+    }, 3000);
+
+    return;
+}
 
 
     // Save email for dashboard welcome message
@@ -172,4 +212,21 @@ function toggleNavMenu() {
     document.getElementById("navLinks").classList.toggle("active");
 }
 
+
+
+function togglePassword(inputId, icon) {
+
+    const passwordInput = document.getElementById(inputId);
+
+    if(passwordInput.type === "password") {
+        passwordInput.type = "text";
+        icon.classList.remove("fa-eye");
+        icon.classList.add("fa-eye-slash");
+    } else {
+        passwordInput.type = "password";
+        icon.classList.remove("fa-eye-slash");
+        icon.classList.add("fa-eye");
+    }
+
+}
 
